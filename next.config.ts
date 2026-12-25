@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Crawlers loading every shelter photo used up Vercel's monthly image quota
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

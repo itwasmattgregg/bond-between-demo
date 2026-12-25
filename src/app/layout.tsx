@@ -15,6 +15,7 @@ const body = Nunito({
 });
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: {
     default: "The Bond Between — Adoption UI Demo",
     template: "%s · Bond Between Demo",
